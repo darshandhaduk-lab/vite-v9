@@ -1,0 +1,29 @@
+{
+  "shapes": [],
+  "frameConfig": {
+    "x": 200,
+    "y": 100,
+    "width": 1920,
+    "height": 1009,
+    "backgroundColor": null,
+    "margins": {
+      "top": 45,
+      "bottom": 45,
+      "left": 35,
+      "right": 35
+    },
+    "alignment": {
+      "top": "auto",
+      "right": "auto",
+      "bottom": "auto",
+      "left": "auto"
+    },
+    "contentAlignment": {
+      "horizontal": "center",
+      "vertical": "center"
+    },
+    "showInAddElementPanel": false
+  },
+  "boardName": "ff",
+  "lastSaved": "2026-02-07T11:10:20.846Z"
+}
